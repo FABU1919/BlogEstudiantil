@@ -20,11 +20,11 @@ lightbox: true
 
 ## 📄 Solución en PDF
 
-[📥 Descargar PDF](../archivos/interrupciones.pdf){.btn-descarga}
+[📥 Descargar PDF](../archivos/02_Interrupciones.pdf){.btn-descarga}
 
-<iframe class="visor-pdf" src="../archivos/interrupciones.pdf"></iframe>
+<iframe class="visor-pdf" src="../archivos/02_Interrupciones.pdf"></iframe>
 
 
 ## ✅ Conclusión
 
-Escribe aquí lo que aprendiste.
+Aprendí cómo el procesador atiende las interrupciones de diferentes dispositivos según sus prioridades. También comprendí cómo representar mediante una línea de tiempo la suspensión y reanudación de las interrupciones, identificando sus tiempos de ejecución y espera

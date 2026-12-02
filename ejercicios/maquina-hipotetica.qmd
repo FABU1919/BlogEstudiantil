@@ -26,10 +26,11 @@ lightbox: true
 
 ## 📄 Solución en PDF
 
-[📥 Descargar PDF](../archivos/maquina-hipotetica.pdf){.btn-descarga}
-<iframe class="visor-pdf" src="../archivos/maquina-hipotetica.pdf"></iframe>
+[📥 Descargar PDF](../archivos/01_Maquina_Hipotetica.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/01_Maquina_Hipotetica.pdf"></iframe>
 
 
 ## ✅ Conclusión
 
-Escribe aquí lo que aprendiste
+Mediante estos ejercicios aprendí cómo funciona la ejecución de instrucciones en una máquina hipotética, comprendiendo la importancia de los registros PC, AC e IR. Además, logré identificar las fases de búsqueda y ejecución, así como los cambios que se producen en la memoria durante cada operación

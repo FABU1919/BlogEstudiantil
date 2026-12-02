@@ -15,6 +15,7 @@ Resolver el ejercicio de la máquina hipotética, completando las tablas de memo
 ### ⚡ Ejercicio 2
 Resolver el ejercicio de gestión de interrupciones en una Raspberry Pi. Dibujar la línea de tiempo de ejecución, determinar el orden de atención de las interrupciones y calcular el tiempo total de procesamiento.
 ![Enunciado del ejercicio 2 ](../imagenes/Ejer2D1.png){width=100%}
+
 ## 📄 Solución en PDF
 
 [📥 Descargar PDF](../archivos/deber001J_Cusquillo.pdf){.btn-descarga}

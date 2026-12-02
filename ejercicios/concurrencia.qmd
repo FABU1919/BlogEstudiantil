@@ -26,11 +26,11 @@ concurrencia, diap. 66–67.
 
 ## 📄 Solución en PDF
 
-[📥 Descargar PDF](../archivos/concurrencia.pdf){.btn-descarga}
+[📥 Descargar PDF](../archivos/04_Concurrencia.pdf){.btn-descarga}
 
-<iframe class="visor-pdf" src="../archivos/concurrencia.pdf"></iframe>
+<iframe class="visor-pdf" src="../archivos/04_Concurrencia.pdf"></iframe>
 
 
 ## ✅ Conclusión
 
-Escribe aquí lo que aprendiste.z
+Aprendí cómo sincronizar la ejecución de múltiples procesos e hilos mediante semáforos, utilizando las operaciones wait() y signal(). También comprendí la importancia de establecer un orden correcto de ejecución para evitar conflictos e interbloqueos y garantizar una adecuada coordinación entre los procesos

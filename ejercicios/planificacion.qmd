@@ -33,11 +33,11 @@ Mensajes_Planificacion, pág. 49–51. Son 3 ejercicios con 18 variantes en tota
 
 ## 📄 Solución en PDF
 
-[📥 Descargar PDF](../archivos/planificacion.pdf){.btn-descarga}
+[📥 Descargar PDF](../archivos/03_Planificacion_de_procesos.pdf){.btn-descarga}
 
-<iframe class="visor-pdf" src="../archivos/planificacion.pdf"></iframe>
+<iframe class="visor-pdf" src="../archivos/03_Planificacion_de_procesos.pdf"></iframe>
 
 
 ## ✅ Conclusión
 
-Escribe aquí lo que aprendiste.
+Aprendí a aplicar diferentes algoritmos de planificación, como FCFS, SJF, SRTF y Round Robin, con y sin prioridades. Mediante los diagramas de Gantt, comprendí cómo calcular los tiempos de respuesta, retorno y espera, además de analizar la influencia del quantum y los cambios de contexto en el rendimiento del sistema
