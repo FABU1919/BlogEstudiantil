@@ -1,0 +1,30 @@
+---
+title: "2. Interrupciones"
+description: "1 ejercicio · 4_SISTEMAS_OPERATIVOS, diap. 25."
+categories: [Ejecución]
+toc: true
+lightbox: true
+---
+
+## 📚 Material de origen
+
+4_SISTEMAS_OPERATIVOS, diap. 25.
+
+## 📋 Ejercicio 1
+
+### Enunciado
+
+![Enunciado del ejercicio 1](../imagenes/interrupciones-ej1.png){width=100%}
+
+### Solución
+
+## 📄 Solución en PDF
+
+[📥 Descargar PDF](../archivos/interrupciones.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/interrupciones.pdf"></iframe>
+
+
+## ✅ Conclusión
+
+Escribe aquí lo que aprendiste.

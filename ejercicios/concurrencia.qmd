@@ -1,0 +1,36 @@
+---
+title: "5. Concurrencia"
+description: "2 ejercicios · concurrencia, diap. 66–67."
+categories: [Concurrencia]
+toc: true
+lightbox: true
+---
+
+## 📚 Material de origen
+
+concurrencia, diap. 66–67.
+
+## 📋 Ejercicio 1
+
+### Enunciado
+
+![Enunciado del ejercicio 1](../imagenes/concurrencia-ej1.png){width=100%}
+
+## 📋 Ejercicio 2
+
+### Enunciado
+
+![Enunciado del ejercicio 2](../imagenes/concurrencia-ej2.png){width=100%}
+
+### Solución
+
+## 📄 Solución en PDF
+
+[📥 Descargar PDF](../archivos/concurrencia.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/concurrencia.pdf"></iframe>
+
+
+## ✅ Conclusión
+
+Escribe aquí lo que aprendiste.z

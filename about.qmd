@@ -4,30 +4,43 @@ title: "👤 Acerca de mí"
 
 ```bash
 $ whoami
-Justin Cusquillo 
+justin
 $ cat materia.txt
 Sistemas Operativos
 ```
 
-¡Hola! Soy **Justin Cusquillo **, estudiante de la Escuela Politécnica Nacional, actualmente cursando el tercer semestre de la carrera de Ingeniería en Ciencias de la Computación. Me apasiona la tecnología y la programación, y siempre estoy buscando aprender y mejorar mis habilidades
-
+¡Hola! 👋 Soy **Justin Cusquillo**, estudiante universitario. Este blog es mi cuaderno digital de la materia de **Sistemas Operativos** 🐧, donde publico mis deberes, tareas en clase, laboratorios y ejercicios propuestos.
 
 ## 🎯 ¿Para qué sirve este blog?
 
 - 📘 **Deberes:** mis tareas resueltas, con el procedimiento explicado.
 - ✏️ **Tarea en clase:** apuntes y ejercicios de cada sesión.
-- 🧪 **Laboratorios:** prácticas con comandos, resultados y conclusiones..
+- 🧪 **Laboratorios:** prácticas con comandos, resultados y conclusiones.
+- 🎯 **Ejercicios propuestos:** ejercicios por bloque con su solución.
 
+## 📚 Temas de la materia
 
-## Herramientas que uso
+| Bloque | Temas |
+|---|---|
+| 🧱 Fundamentos | 1. Introducción · 2. Tipos y arquitecturas |
+| ⚙️ Ejecución | 3. Máquina hipotética · 4. Llamadas al sistema · 5. Interrupciones |
+| 🔄 Procesos e hilos | 6. Estados · 7. Estructuras de control · 8. Suspendidos y swapping · 9. `fork`, `exec`, `wait` · 10. Hilos |
+| 🔒 Concurrencia | 12. Programación concurrente · 13. Condiciones de carrera · 14. Mutex · 15. Interbloqueo e inanición · 16. Semáforos · 17. Problemas clásicos · 18. Monitores |
+| 📨 Comunicación | 11. IPC · 19. Paso de mensajes · 24. Señales POSIX · 25. Sockets |
+| ⏱️ Planificación | 20. FCFS, SJF, SRTF, RR y prioridades · 21. Prioridades dinámicas · 22. MLQ · 23. MLFQ |
+| 🐧 Linux | 26. Introducción y comandos básicos |
 
-- 🐧 Linux (Ubuntu / WSL) y la terminal Bash
+## 🛠️ Herramientas que uso
+
+- 🐧 Linux (Ubuntu / VM) y la terminal Bash
 - 💻 VS Code
 - 📄 Quarto para este blog
 - 🌐 Git y GitHub
 
-## Contacto
+## 📬 Contacto
 
 - GitHub: [FABU1919](https://github.com/FABU1919)
 - LinkedIn: [Justin-Fabian-Cusquillo-Guadamud](https://www.linkedin.com/in/justin-fabian-cusquillo-guadamud-b41728419/)
 - Numero de contacto: +593986159658
+
+

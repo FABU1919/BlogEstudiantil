@@ -18,9 +18,11 @@ website:
       - href: deberes.qmd
         text: "📘 Deberes"
       - href: clases.qmd
-        text: "🧑‍🏫 Trabajos en clase"
+        text: "✏️ Tarea en clase"
       - href: laboratorios.qmd
         text: "🧪 Laboratorios"
+      - href: ejercicios.qmd
+        text: "🎯 Ejercicios propuestos"
       - href: about.qmd
         text: "👤 Acerca de mí"
     right:

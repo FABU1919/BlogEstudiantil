@@ -1,0 +1,35 @@
+---
+title: "1. Máquina hipotética"
+description: "2 ejercicios · 2_INTRODUCCION, diap. 66–67."
+categories: [Ejecución]
+toc: true
+lightbox: true
+---
+
+## 📚 Material de origen
+
+2_INTRODUCCION, diap. 66–67.
+
+## 📋 Ejercicio 1
+
+### Enunciado
+
+![Enunciado del ejercicio 1](../imagenes/maquina-ej1.png){width=100%}
+
+## 📋 Ejercicio 2
+
+### Enunciado
+
+![Enunciado del ejercicio 2](../imagenes/maquina-ej2.png){width=100%}
+
+### Solución
+
+## 📄 Solución en PDF
+
+[📥 Descargar PDF](../archivos/maquina-hipotetica.pdf){.btn-descarga}
+<iframe class="visor-pdf" src="../archivos/maquina-hipotetica.pdf"></iframe>
+
+
+## ✅ Conclusión
+
+Escribe aquí lo que aprendiste

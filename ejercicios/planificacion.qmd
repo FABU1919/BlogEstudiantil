@@ -1,0 +1,43 @@
+---
+title: "3. Planificación"
+description: "3 ejercicios (18 variantes) · Mensajes_Planificacion, pág. 49–51."
+categories: [Planificación]
+toc: true
+lightbox: true
+---
+
+## 📚 Material de origen
+
+Mensajes_Planificacion, pág. 49–51. Son 3 ejercicios con 18 variantes en total
+
+## 📋 Ejercicio 1
+
+### Enunciado
+
+![Enunciado del ejercicio 1](../imagenes/planificacion-ej1.png){width=100%}
+
+## 📋 Ejercicio 2
+
+### Enunciado
+
+![Enunciado del ejercicio 2](../imagenes/planificacion-ej2.png){width=100%}
+
+## 📋 Ejercicio 3
+
+### Enunciado
+
+![Enunciado del ejercicio 3](../imagenes/planificacion-ej3.png){width=100%}
+
+
+### Solución
+
+## 📄 Solución en PDF
+
+[📥 Descargar PDF](../archivos/planificacion.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/planificacion.pdf"></iframe>
+
+
+## ✅ Conclusión
+
+Escribe aquí lo que aprendiste.
