@@ -26,9 +26,9 @@ lightbox: true
 
 ## 📄 Solución en PDF
 
-[📥 Descargar PDF](../archivos/01_Maquina_Hipotetica.pdf){.btn-descarga}
+[📥 Descargar PDF](../archivos/01_Maquina_hipotetica.pdf){.btn-descarga}
 
-<iframe class="visor-pdf" src="../archivos/01_Maquina_Hipotetica.pdf"></iframe>
+<iframe class="visor-pdf" src="../archivos/01_Maquina_hipotetica.pdf"></iframe>
 
 
 ## ✅ Conclusión
