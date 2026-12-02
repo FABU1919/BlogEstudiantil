@@ -10,13 +10,6 @@
     ]
   },
   {
-    "listing": "/clases.html",
-    "items": [
-      "/clases/clase-02.html",
-      "/clases/clase-01.html"
-    ]
-  },
-  {
     "listing": "/deberes.html",
     "items": [
       "/deberes/deber-05.html",
@@ -27,12 +20,18 @@
     ]
   },
   {
+    "listing": "/clases.html",
+    "items": [
+      "/clases/clase-02.html",
+      "/clases/clase-01.html"
+    ]
+  },
+  {
     "listing": "/ejercicios.html",
     "items": [
       "/ejercicios/maquina-hipotetica.html",
       "/ejercicios/interrupciones.html",
       "/ejercicios/planificacion.html",
-      "/ejercicios/prioridades-y-colas.html",
       "/ejercicios/concurrencia.html"
     ]
   }
