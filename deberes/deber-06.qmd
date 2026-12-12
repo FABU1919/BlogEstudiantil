@@ -1,0 +1,19 @@
+---
+title: "📘 Deber 5"
+description: "Memoria Algoritmos "
+date: 2026-12-12
+categories: [Deber]
+toc: true
+lightbox: true
+---
+
+## 📋 Enunciado
+
+### 🧮 Ejercicio 1
+![Enunciado del ejercicio 1 ](../imagenes/Ejer1D6.png){width=100%}
+
+## 📄 Solución en PDF
+
+[📥 Descargar PDF](../archivos/deber006J_Cusquillo.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/deber006J_Cusquillo.pdf"></iframe>
