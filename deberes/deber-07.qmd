@@ -1,0 +1,22 @@
+---
+title: "📘 Deber 7"
+description: "Memoria de procesos "
+date: 2026-12-14
+categories: [Deber]
+toc: true
+lightbox: true
+---
+
+## 📋 Enunciado
+
+### 🧮 Ejercicio 1
+![Enunciado del ejercicio 1 ](../imagenes/Ejer1D7.png){width=100%}
+
+### ⚡ Ejercicio 2
+![Enunciado del ejercicio 2 ](../imagenes/Ejer2D7.png){width=100%}
+
+## 📄 Solución en PDF
+
+[📥 Descargar PDF](../archivos/deber007J_Cusquillo.pdf){.btn-descarga}
+
+<iframe class="visor-pdf" src="../archivos/deber007J_Cusquillo.pdf"></iframe>

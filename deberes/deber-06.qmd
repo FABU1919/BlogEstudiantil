@@ -1,5 +1,5 @@
 ---
-title: "📘 Deber 5"
+title: "📘 Deber 6"
 description: "Memoria Algoritmos "
 date: 2026-12-12
 categories: [Deber]
